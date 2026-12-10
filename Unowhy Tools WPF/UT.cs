@@ -171,8 +171,8 @@ namespace Unowhy_Tools
         public static string online_datas = "https://raw.githubusercontent.com/STY1001/Unowhy-Tools/master/Update/datas.json";
         public static string utpath = "C:\\Unowhy Tools";
 
-        public static int verfull = 3107;
-        public static string verbuild = "2200051225";
+        public static int verfull = 3108;
+        public static string verbuild = "223610122026";
         public static bool verisdeb = false;
 
         public static Dictionary<string, string> skumodel = new Dictionary<string, string>
