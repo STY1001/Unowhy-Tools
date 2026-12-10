@@ -90,8 +90,11 @@ public partial class DrvCloud : INavigableView<DashboardViewModel>
                 selectY132019.IsSelected = true;
                 break;
             case "20180329314":
-            case "Y11G201S2M":
                 selectY13m3.IsSelected = true;
+                break;
+            case "Y11G201S2M":
+            case "Y11G501S2M":
+                selectY11G2.IsSelected = true;
                 break;
             case "Y11G001S4E":
                 selectY11G1.IsSelected = true;
@@ -381,7 +384,7 @@ public partial class DrvCloud : INavigableView<DashboardViewModel>
                             {
                                 continue;
                             }
-                            if (pcmodel == "Y11G201S2M" && !selectY11G2.IsSelected)
+                            if ((pcmodel == "Y11G201S2M" || pcmodel == "Y11G501S2M") && !selectY11G2.IsSelected)
                             {
                                 continue;
                             }
