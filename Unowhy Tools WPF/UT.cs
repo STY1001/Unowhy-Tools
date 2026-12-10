@@ -173,7 +173,7 @@ namespace Unowhy_Tools
 
         public static int verfull = 3108;
         public static string verbuild = "223610122026";
-        public static bool verisdeb = false;
+        public static bool verisdeb = true;
 
         public static Dictionary<string, string> skumodel = new Dictionary<string, string>
         {
